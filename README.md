@@ -92,6 +92,7 @@
 
 - [CX Agent Studio MCP Server](https://github.com/Yash-Kavaiya/cx-agent-studio-mcp) — Model Context Protocol server for CX Agent Studio
 - [Dialogflow CX MCP Server](https://github.com/Yash-Kavaiya/mcp-server-conversation-agents) — MCP server for bidirectional communication with Dialogflow CX
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 ## 🛠️ Tools & SDKs
